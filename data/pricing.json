@@ -774,7 +774,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1095",
@@ -783,7 +783,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1096",
@@ -792,34 +792,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1097",
-      "price": "11.15",
+      "price": "11.20",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1098",
-      "price": "12.05",
+      "price": "12.10",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1099",
-      "price": "15.05",
+      "price": "15.10",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1100",
@@ -828,7 +828,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1101",
@@ -837,7 +837,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1102",
@@ -846,34 +846,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1103",
-      "price": "7.65",
+      "price": "7.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1104",
-      "price": "8.55",
+      "price": "8.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1105",
-      "price": "11.55",
+      "price": "11.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1106",
@@ -882,7 +882,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1107",
@@ -891,7 +891,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1108",
@@ -900,34 +900,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1109",
-      "price": "6.80",
+      "price": "6.85",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1110",
-      "price": "7.70",
+      "price": "7.75",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1111",
-      "price": "10.70",
+      "price": "10.75",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1112",
@@ -936,7 +936,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1113",
@@ -945,7 +945,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1114",
@@ -954,34 +954,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1115",
-      "price": "5.75",
+      "price": "5.80",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1116",
-      "price": "6.65",
+      "price": "6.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1117",
-      "price": "9.65",
+      "price": "9.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1118",
@@ -990,7 +990,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1119",
@@ -999,34 +999,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1120",
-      "price": "5.00",
+      "price": "5.05",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1121",
-      "price": "5.90",
+      "price": "5.95",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1122",
-      "price": "8.90",
+      "price": "8.95",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1123",
@@ -1035,7 +1035,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1124",
@@ -1044,34 +1044,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1125",
-      "price": "4.35",
+      "price": "4.40",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1126",
-      "price": "5.25",
+      "price": "5.30",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1127",
-      "price": "8.25",
+      "price": "8.30",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1128",
@@ -1080,7 +1080,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1129",
@@ -1089,34 +1089,34 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1130",
-      "price": "4.25",
+      "price": "4.30",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1131",
-      "price": "5.15",
+      "price": "5.20",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1132",
-      "price": "8.15",
+      "price": "8.20",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1133",
@@ -1125,38 +1125,38 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1134",
-      "price": "3.65",
+      "price": "3.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1135",
-      "price": "4.55",
+      "price": "4.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1136",
-      "price": "7.55",
+      "price": "7.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1137",
-      "price": "1.80",
+      "price": "1.85",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -1165,7 +1165,7 @@
     },
     {
       "od": "od_1138",
-      "price": "2.70",
+      "price": "2.75",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -1174,7 +1174,7 @@
     },
     {
       "od": "od_1139",
-      "price": "5.70",
+      "price": "5.75",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -1188,7 +1188,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1141",
@@ -1197,7 +1197,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1142",
@@ -1206,7 +1206,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1143",
@@ -1215,7 +1215,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1144",
@@ -1224,7 +1224,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1145",
@@ -1233,7 +1233,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1146",
@@ -1242,7 +1242,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1147",
@@ -1354,7 +1354,7 @@
     },
     {
       "od": "od_1159",
-      "price": "2.50",
+      "price": "2.45",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -1966,219 +1966,219 @@
     },
     {
       "od": "od_1227",
-      "price": "16.80",
+      "price": "16.85",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1228",
-      "price": "18.20",
+      "price": "18.25",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1229",
-      "price": "18.40",
+      "price": "18.45",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1230",
-      "price": "13.30",
+      "price": "13.35",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1231",
-      "price": "14.70",
+      "price": "14.75",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1232",
-      "price": "14.90",
+      "price": "14.95",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1233",
-      "price": "12.45",
+      "price": "12.50",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1234",
-      "price": "13.85",
+      "price": "13.90",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1235",
-      "price": "14.05",
+      "price": "14.10",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1236",
-      "price": "11.40",
+      "price": "11.45",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1237",
-      "price": "12.80",
+      "price": "12.85",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1238",
-      "price": "13.00",
+      "price": "13.05",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1239",
-      "price": "10.65",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1240",
-      "price": "12.05",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1241",
-      "price": "12.25",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1242",
-      "price": "10.00",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1243",
-      "price": "11.40",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1244",
-      "price": "11.60",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1245",
-      "price": "9.90",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1246",
-      "price": "11.30",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1247",
-      "price": "11.50",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1248",
-      "price": "9.30",
-      "road": "95",
-      "ratetype": "null",
-      "time": "2026-12-15 01:00:00",
-      "direction": "N",
-      "status": "closed"
-    },
-    {
-      "od": "od_1249",
       "price": "10.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
-      "od": "od_1250",
-      "price": "10.90",
+      "od": "od_1240",
+      "price": "12.10",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
+    },
+    {
+      "od": "od_1241",
+      "price": "12.30",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1242",
+      "price": "10.05",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1243",
+      "price": "11.45",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1244",
+      "price": "11.65",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1245",
+      "price": "9.95",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1246",
+      "price": "11.35",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1247",
+      "price": "11.55",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1248",
+      "price": "9.35",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1249",
+      "price": "10.75",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
+    },
+    {
+      "od": "od_1250",
+      "price": "10.95",
+      "road": "95",
+      "ratetype": "null",
+      "time": "2026-12-15 01:00:00",
+      "direction": "N",
+      "status": "open"
     },
     {
       "od": "od_1254",
@@ -2187,7 +2187,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1255",
@@ -2196,7 +2196,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1256",
@@ -2205,7 +2205,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1257",
@@ -2214,7 +2214,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1258",
@@ -2223,7 +2223,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1259",
@@ -2232,7 +2232,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1260",
@@ -2241,7 +2241,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1261",
@@ -2250,7 +2250,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1262",
@@ -2259,7 +2259,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1263",
@@ -2268,7 +2268,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1264",
@@ -2277,7 +2277,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1265",
@@ -2286,7 +2286,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1266",
@@ -2295,7 +2295,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1267",
@@ -2304,7 +2304,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1268",
@@ -2313,7 +2313,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1269",
@@ -2322,7 +2322,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1270",
@@ -2331,7 +2331,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1271",
@@ -2340,7 +2340,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1272",
@@ -2349,7 +2349,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1273",
@@ -2358,7 +2358,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1274",
@@ -2367,7 +2367,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1275",
@@ -2376,7 +2376,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1276",
@@ -2385,61 +2385,61 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1277",
-      "price": "15.45",
+      "price": "15.50",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1278",
-      "price": "16.35",
+      "price": "16.40",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1279",
-      "price": "19.35",
+      "price": "19.40",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1280",
-      "price": "21.10",
+      "price": "21.15",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1281",
-      "price": "22.50",
+      "price": "22.55",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1282",
-      "price": "22.70",
+      "price": "22.75",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1283",
@@ -2538,7 +2538,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1294",
@@ -2547,7 +2547,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1295",
@@ -2556,7 +2556,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1296",
@@ -2565,7 +2565,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1297",
@@ -2574,61 +2574,61 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1298",
-      "price": "12.65",
+      "price": "12.70",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1299",
-      "price": "13.55",
+      "price": "13.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1300",
-      "price": "16.55",
+      "price": "16.60",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1301",
-      "price": "18.30",
+      "price": "18.35",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1302",
-      "price": "19.70",
+      "price": "19.75",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1303",
-      "price": "19.90",
+      "price": "19.95",
       "road": "95",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1304",
@@ -2637,7 +2637,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1305",
@@ -2781,7 +2781,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1349",
@@ -2790,7 +2790,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1350",
@@ -2799,7 +2799,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1351",
@@ -2808,7 +2808,7 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1352",
@@ -2817,11 +2817,11 @@
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
       "direction": "N",
-      "status": "closed"
+      "status": "open"
     },
     {
       "od": "od_1357",
-      "price": "13.15",
+      "price": "13.20",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2830,7 +2830,7 @@
     },
     {
       "od": "od_1358",
-      "price": "9.65",
+      "price": "9.70",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2839,7 +2839,7 @@
     },
     {
       "od": "od_1359",
-      "price": "8.80",
+      "price": "8.85",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2848,7 +2848,7 @@
     },
     {
       "od": "od_1360",
-      "price": "7.75",
+      "price": "7.80",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2857,7 +2857,7 @@
     },
     {
       "od": "od_1361",
-      "price": "7.00",
+      "price": "7.05",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2866,7 +2866,7 @@
     },
     {
       "od": "od_1362",
-      "price": "6.35",
+      "price": "6.40",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2875,7 +2875,7 @@
     },
     {
       "od": "od_1363",
-      "price": "6.25",
+      "price": "6.30",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2884,7 +2884,7 @@
     },
     {
       "od": "od_1364",
-      "price": "5.65",
+      "price": "5.70",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2893,7 +2893,7 @@
     },
     {
       "od": "od_1365",
-      "price": "3.80",
+      "price": "3.85",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2920,7 +2920,7 @@
     },
     {
       "od": "od_1368",
-      "price": "2.95",
+      "price": "3.00",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2929,7 +2929,7 @@
     },
     {
       "od": "od_1369",
-      "price": "17.45",
+      "price": "17.50",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -2938,7 +2938,7 @@
     },
     {
       "od": "od_1370",
-      "price": "14.65",
+      "price": "14.70",
       "road": "null",
       "ratetype": "null",
       "time": "2026-12-15 01:00:00",
@@ -3126,7 +3126,7 @@
       "status": "null"
     }
   ],
-  "direction_95": "C",
+  "direction_95": "N",
   "#cache": {
     "max-age": 3600,
     "contexts": [
